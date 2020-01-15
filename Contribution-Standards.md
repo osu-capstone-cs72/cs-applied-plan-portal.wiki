@@ -13,6 +13,8 @@
 
 ## Naming conventions
 
+* Use `lowercase` for directory names. Use dashes wisely to make long directory names more readable.
+* Use `camelCase` for file names.
 * Use `camelCase` for variables, properties and function names.
 * Use `PascalCase` for class names.
 * Use `camelCase` for most constants.
