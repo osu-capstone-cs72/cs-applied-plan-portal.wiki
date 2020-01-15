@@ -15,7 +15,8 @@
 
 * Use `camelCase` for variables, properties and function names.
 * Use `PascalCase` for class names.
-* Use `UPPERCASE` for constants. Use underscores wisely to make long constant names more readable.
+* Use `camelCase` for most constants.
+* Use `UPPERCASE` for constants that represent values with arbitrary meaning. Use underscores wisely to make long constant names more readable.
 
 ## Object instantiation
 
