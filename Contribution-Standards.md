@@ -1,38 +1,47 @@
-### Formatting
+## Formatting
+
 * Indent by two spaces, and never use tab characters.
-* Use UNIX-style line breaks.
+* Use UNIX-style line breaks (`\n`).
 * Remove trailing white space.
 * Use semicolons at the ends of lines as appropriate.
-* Limit line length to approximately 80-characters (soft limit).
-* Prefer template literals or double quotes for strings.
+* Limit line length to approximately 80 characters (soft limit).
+* Prefer template literals (`` `foo` ``) or double quotes for strings. Avoid escapes if possible.
 * Place opening curly braces on the same line as the function/condition.
-* Use let and const instead of var.
-* Declare one variable per let/const statement.
+* Use `let` and `const` instead of `var`.
+* Declare one variable per `let`/`const` statement.
+* Make sure ESLint produces no error before merging to `master`.
 
-### Naming conventions
-* Use camelCase for variables, properties and function names.
-* Use PascalCase for class names.
-* Use UPPERCASE for constants.
+## Naming conventions
 
-### Object instantiation
-* Use trailing commas and put short declarations on a single line. 
+* Use `camelCase` for variables, properties and function names.
+* Use `PascalCase` for class names.
+* Use `UPPERCASE` for constants. Use underscores wisely to make long constant names more readable.
+
+## Object instantiation
+
+* Use trailing commas and put short declarations on a single line.
 * Prefer unquoted, one-word object keys.
 * Place constructors at the tops of class declarations.
 * Remove spaces between brackets and their contents.
 
-### Conditionals
-* Use the strict equality operator for conditionals.
+## Conditionals
+
+* Use the strict equality operator (`===` and `!==`) for conditionals.
 * For non-trivial conditionals, assign the result to a descriptive variable name before use.
 
-### Functions
+## Functions
+
 * Keep functions reasonably short.
 * Break reused logic out into its own function if applicable.
 * Eagerly return from functions for invalid conditions, instead of using if-else.
 * For chained methods (e.g., for promises), use one method per line.
 
-### Comments
-* Use double-slashes for every line of a multi-line comment.
+## Comments
 
-### Miscellaneous
-* Require statements should be at the top.
-* Phrase Git commit messages in present tense.
+* Use double-slashes (`//`) for every line of a multi-line comment.
+* At least one space must follow double-slashes before the comment.
+
+## Miscellaneous
+
+* `require` statements should be at the top.
+* Phrase Git commit messages in the present tense.
