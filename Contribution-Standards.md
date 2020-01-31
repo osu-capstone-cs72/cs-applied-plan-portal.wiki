@@ -9,7 +9,6 @@
 * Place opening curly braces on the same line as the function/condition.
 * Use `let` and `const` instead of `var`.
 * Declare one variable per `let`/`const` statement.
-* Make sure ESLint produces no error before merging to `master`.
 
 ## Naming conventions
 
@@ -46,3 +45,4 @@
 
 * `require` statements should be at the top.
 * Phrase Git commit messages in the present tense.
+* ESLint checks must pass with no errors prior to merging to `master`.
